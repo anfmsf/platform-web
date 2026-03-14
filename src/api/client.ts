@@ -4,7 +4,7 @@
  */
 
 // In dev use proxy (/api -> backend) to avoid CORS. In prod use VITE_API_URL or default.
-const BASE =
+export const BASE =
   import.meta.env.VITE_API_URL !== undefined && import.meta.env.VITE_API_URL !== ''
     ? import.meta.env.VITE_API_URL
     : import.meta.env.DEV

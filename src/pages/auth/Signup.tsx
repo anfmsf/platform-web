@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '@/auth/AuthContext'
+import { BASE } from '@/api/client'
 import type { Role } from '@/auth/AuthContext'
 
 export function Signup() {
@@ -110,6 +111,23 @@ export function Signup() {
           <button type="submit" className="btn-primary w-full" disabled={loading}>
             {loading ? 'Creating account...' : 'Sign up'}
           </button>
+          <div className="relative my-4">
+            <span className="block text-center text-sm text-gray-500">or sign up with</span>
+          </div>
+          <div className="grid grid-cols-2 gap-3">
+            <a
+              href={`${BASE}/auth/oauth2/authorization/google`}
+              className="btn-secondary flex items-center justify-center gap-2"
+            >
+              Google
+            </a>
+            <a
+              href={`${BASE}/auth/oauth2/authorization/facebook`}
+              className="btn-secondary flex items-center justify-center gap-2"
+            >
+              Facebook
+            </a>
+          </div>
         </form>
         <p className="mt-4 text-sm text-gray-500">
           Already have an account? <Link to="/login" className="text-primary hover:underline">Log in</Link>

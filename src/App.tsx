@@ -5,6 +5,7 @@ import { ProtectedRoute } from '@/components/ProtectedRoute'
 
 import { Login } from '@/pages/auth/Login'
 import { Signup } from '@/pages/auth/Signup'
+import { OAuthCallback } from '@/pages/auth/OAuthCallback'
 import { Home } from '@/pages/customer/Home'
 import { Catalog } from '@/pages/customer/Catalog'
 import { Book } from '@/pages/customer/Book'
@@ -43,6 +44,7 @@ function AppRoutes() {
       <Routes>
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
+        <Route path="/oauth/callback" element={<OAuthCallback />} />
 
         <Route path="/" element={<Home />} />
         <Route path="/catalog" element={<Catalog />} />

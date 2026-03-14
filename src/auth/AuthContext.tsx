@@ -18,6 +18,8 @@ interface AuthContextValue {
   signup: (data: SignupData) => Promise<void>
   logout: () => Promise<void>
   refreshStoredToken: () => Promise<boolean>
+  /** Re-read user/token from sessionStorage (e.g. after OAuth callback). */
+  hydrateFromStorage: () => void
 }
 
 export interface SignupData {
@@ -122,6 +124,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     setUser(null)
   }, [])
 
+  const hydrateFromStorage = useCallback(() => {
+    loadStored()
+  }, [loadStored])
+
   const value: AuthContextValue = {
     user,
     loading,
@@ -129,6 +135,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     signup,
     logout,
     refreshStoredToken,
+    hydrateFromStorage,
   }
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>
