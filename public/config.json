@@ -1,0 +1,14 @@
+{
+  "companyName": "Service Marketplace",
+  "tagline": "Book trusted pros at home",
+  "serviceLabels": {
+    "ELECTRICIAN": "Electrical",
+    "PLUMBING": "Plumbing",
+    "CLEANING": "Cleaning",
+    "CONSTRUCTION": "Construction",
+    "LABOUR": "Labour"
+  },
+  "supportEmail": "support@example.com",
+  "termsUrl": "/terms",
+  "privacyUrl": "/privacy"
+}
