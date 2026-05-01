@@ -19,7 +19,17 @@ npm install
 npm run dev
 ```
 
+Or run the helper script:
+
+```bash
+./scripts/run-web.sh
+```
+
 Open [http://localhost:3000](http://localhost:3000). Ensure the backend (gateway + services) is running at `http://localhost:8080`.
+
+## End-to-end scenarios (manual QA)
+
+UI-based walkthrough (labels, nav, buttons): [docs/E2E_SCENARIOS.md](docs/E2E_SCENARIOS.md).
 
 ## Config (branding)
 
